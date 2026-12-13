@@ -1,0 +1,12 @@
+{
+	"name": "parquetfilestored",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "AzureBlobFS",
+		"typeProperties": {
+			"url": "https://adlsdevhpprojectnew.dfs.core.windows.net/",
+			"encryptedCredential": "ew0KICAiVmVyc2lvbiI6ICIyMDE3LTExLTMwIiwNCiAgIlByb3RlY3Rpb25Nb2RlIjogIktleSIsDQogICJTZWNyZXRDb250ZW50VHlwZSI6ICJQbGFpbnRleHQiLA0KICAiQ3JlZGVudGlhbElkIjogIkRBVEFGQUNUT1JZQDZCQURBNUJFLTlFMDktNDZCMS1BRkQ0LThGOTdFNkQ2QjUyNF85N2MwYmE4OS1lZjc5LTQwMTEtOTFlYS1jYTRiNjk2MTM2ODUiDQp9"
+		}
+	}
+}
