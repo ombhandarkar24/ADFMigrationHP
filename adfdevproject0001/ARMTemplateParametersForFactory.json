@@ -1,0 +1,81 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "adfdevproject0001"
+		},
+		"CSVtoparquetlinked_accountKey": {
+			"value": ""
+		},
+		"LS_SQLSERVER_onpremise_password": {
+			"value": ""
+		},
+		"LS_SQL_SERVER_DBO_password": {
+			"value": ""
+		},
+		"LS_sql_migrated_ADLSLS_accountKey": {
+			"value": ""
+		},
+		"parquetfilestored_accountKey": {
+			"value": ""
+		},
+		"LS_SQL_LOOKUP_password": {
+			"value": ""
+		},
+		"Ls_Parent_SqlServer_DW_password": {
+			"value": ""
+		},
+		"LS_SQLTable_Load_accountKey": {
+			"value": ""
+		},
+		"CSVtoparquetlinked_properties_typeProperties_url": {
+			"value": "https://adlsdevhpprojectinput.dfs.core.windows.net/"
+		},
+		"LS_SQLSERVER_onpremise_properties_typeProperties_server": {
+			"value": ".\\SQLEXPRESS"
+		},
+		"LS_SQLSERVER_onpremise_properties_typeProperties_database": {
+			"value": "AdventureWorks2025"
+		},
+		"LS_SQLSERVER_onpremise_properties_typeProperties_userName": {
+			"value": "sa"
+		},
+		"LS_SQL_SERVER_DBO_properties_typeProperties_server": {
+			"value": ".\\SQLEXPRESS"
+		},
+		"LS_SQL_SERVER_DBO_properties_typeProperties_database": {
+			"value": "sqlmigration"
+		},
+		"LS_SQL_SERVER_DBO_properties_typeProperties_userName": {
+			"value": "sa"
+		},
+		"LS_sql_migrated_ADLSLS_properties_typeProperties_url": {
+			"value": "https://adlsdevhpprojectnew.dfs.core.windows.net/"
+		},
+		"parquetfilestored_properties_typeProperties_url": {
+			"value": "https://adlsdevhpprojectnew.dfs.core.windows.net/"
+		},
+		"LS_SQL_LOOKUP_properties_typeProperties_server": {
+			"value": ".\\SQLEXPRESS"
+		},
+		"LS_SQL_LOOKUP_properties_typeProperties_database": {
+			"value": "sqlmigration"
+		},
+		"LS_SQL_LOOKUP_properties_typeProperties_userName": {
+			"value": "sa"
+		},
+		"Ls_Parent_SqlServer_DW_properties_typeProperties_server": {
+			"value": ".\\SQLEXPRESS"
+		},
+		"Ls_Parent_SqlServer_DW_properties_typeProperties_database": {
+			"value": "sqlmigration"
+		},
+		"Ls_Parent_SqlServer_DW_properties_typeProperties_userName": {
+			"value": "sa"
+		},
+		"LS_SQLTable_Load_properties_typeProperties_url": {
+			"value": "https://adlsdevhpprojectnew.dfs.core.windows.net/"
+		}
+	}
+}
