@@ -768,6 +768,38 @@
 			"dependsOn": [
 				"[concat(variables('factoryId'), '/linkedServices/Ls_Parent_SqlServer_DW')]"
 			]
+		},
+		{
+			"name": "[concat(parameters('factoryName'), '/Migrate_SQLserver_data_9')]",
+			"type": "Microsoft.DataFactory/factories/triggers",
+			"apiVersion": "2018-06-01",
+			"properties": {
+				"annotations": [],
+				"runtimeState": "Started",
+				"pipelines": [
+					{
+						"pipelineReference": {
+							"referenceName": "Parent Pipeline Orchestration",
+							"type": "PipelineReference"
+						},
+						"parameters": {}
+					}
+				],
+				"type": "ScheduleTrigger",
+				"typeProperties": {
+					"recurrence": {
+						"frequency": "Week",
+						"interval": 1,
+						"startTime": "2026-12-19T09:00:00",
+						"endTime": "2027-01-03T12:00:00",
+						"timeZone": "India Standard Time",
+						"schedule": {}
+					}
+				}
+			},
+			"dependsOn": [
+				"[concat(variables('factoryId'), '/pipelines/Parent Pipeline Orchestration')]"
+			]
 		}
 	]
 }
