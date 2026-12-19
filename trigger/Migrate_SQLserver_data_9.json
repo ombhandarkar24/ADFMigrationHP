@@ -1,0 +1,25 @@
+{
+	"name": "Migrate_SQLserver_data_9",
+	"properties": {
+		"annotations": [],
+		"runtimeState": "Started",
+		"pipelines": [
+			{
+				"pipelineReference": {
+					"referenceName": "Parent Pipeline Orchestration",
+					"type": "PipelineReference"
+				}
+			}
+		],
+		"type": "ScheduleTrigger",
+		"typeProperties": {
+			"recurrence": {
+				"frequency": "Week",
+				"interval": 1,
+				"startTime": "2026-12-19T09:00:00",
+				"endTime": "2027-01-03T12:00:00",
+				"timeZone": "India Standard Time"
+			}
+		}
+	}
+}
