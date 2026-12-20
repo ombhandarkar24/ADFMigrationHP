@@ -2,7 +2,7 @@
 	"name": "Migrate_SQLserver_data_9",
 	"properties": {
 		"annotations": [],
-		"runtimeState": "Started",
+		"runtimeState": "Stopped",
 		"pipelines": [
 			{
 				"pipelineReference": {
