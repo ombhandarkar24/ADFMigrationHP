@@ -9,6 +9,12 @@
 					"referenceName": "Parent Pipeline Orchestration",
 					"type": "PipelineReference"
 				}
+			},
+			{
+				"pipelineReference": {
+					"referenceName": "Child Pipeline Incremental",
+					"type": "PipelineReference"
+				}
 			}
 		],
 		"type": "ScheduleTrigger",
@@ -17,7 +23,7 @@
 				"frequency": "Week",
 				"interval": 1,
 				"startTime": "2026-12-19T09:00:00",
-				"endTime": "2027-01-03T12:00:00",
+				"endTime": "2026-12-20T12:00:00",
 				"timeZone": "India Standard Time"
 			}
 		}
